@@ -11,7 +11,7 @@ Right now I'm building **[Vex](https://vexlang.org)**, a compiled language, and 
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vex-language/.github/main/assets/vex-lockup-dark.svg">
   <img src="https://raw.githubusercontent.com/vex-language/.github/main/assets/vex-lockup-light.svg" alt="Vex" height="40">
 </picture></a>
-&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
+<img src="assets/divider.svg" alt="" height="40">
 <a href="https://github.com/vex-language/vex-ui"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vex-language/.github/main/assets/vex-ui-lockup-dark.svg">
   <img src="https://raw.githubusercontent.com/vex-language/.github/main/assets/vex-ui-lockup-light.svg" alt="Vex UI" height="56">
