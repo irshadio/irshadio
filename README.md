@@ -41,4 +41,4 @@ Go · C · Dart / Flutter · Swift / Objective-C · Kotlin · TypeScript — com
 
 <br>
 
-<sub>[vexlang.org](https://vexlang.org) · [ui.vexlang.org](https://ui.vexlang.org) · [figmcp.web.app](https://figmcp.web.app)</sub>
+<sub>[hello@vexlang.org](mailto:hello@vexlang.org) · [vexlang.org](https://vexlang.org) · [ui.vexlang.org](https://ui.vexlang.org) · [figmcp.web.app](https://figmcp.web.app)</sub>
