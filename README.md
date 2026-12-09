@@ -6,12 +6,17 @@ Right now I'm building **[Vex](https://vexlang.org)**, a compiled language, and 
 
 <br>
 
-<a href="https://github.com/vex-language">
-<picture>
+<p align="center">
+<a href="https://github.com/vex-language/vex-lang"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vex-language/.github/main/assets/vex-lockup-dark.svg">
   <img src="https://raw.githubusercontent.com/vex-language/.github/main/assets/vex-lockup-light.svg" alt="Vex" height="40">
-</picture>
-</a>
+</picture></a>
+&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/vex-language/vex-ui"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vex-language/.github/main/assets/vex-ui-lockup-dark.svg">
+  <img src="https://raw.githubusercontent.com/vex-language/.github/main/assets/vex-ui-lockup-light.svg" alt="Vex UI" height="56">
+</picture></a>
+</p>
 
 #### [vex-language](https://github.com/vex-language) — creator and maintainer
 
