@@ -19,7 +19,6 @@ Right now I'm building **[Vex](https://vexlang.org)**, a compiled language, and 
 |---|---|---|
 | [vex-lang](https://github.com/vex-language/vex-lang) | Compiled, statically typed language. Compiles ahead of time through C to a standalone native binary; a hello world is about 50 KB and starts in under 2 ms. Tracing GC, type inference, optionals, exhaustive matching. | Go, C |
 | [vex-ui](https://github.com/vex-language/vex-ui) | Native UI framework for iOS and Android. Views are plain Vex; state changes rebuild the tree, diff it, and patch only the native views that changed. One flex layout engine for both platforms. | Vex, C, Objective-C, Kotlin |
-| [homebrew-tap](https://github.com/vex-language/homebrew-tap) | `brew install vex-language/tap/vex`, updated by the release pipeline on every tag. | Ruby |
 | [vex-website](https://github.com/vex-language/vex-website) · [vex-ui-website](https://github.com/vex-language/vex-ui-website) | Docs at [vexlang.org](https://vexlang.org) and [ui.vexlang.org](https://ui.vexlang.org). Every code sample is checked against the compiler. | Next.js, MDX |
 
 #### Tools
