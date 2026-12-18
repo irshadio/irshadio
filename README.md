@@ -28,6 +28,18 @@ Right now I'm building **[Vex](https://vexlang.org)**, a compiled language, and 
 
 <br>
 
+#### Open source contributions
+
+| Project | Contribution | Status |
+|---|---|---|
+| [flutter/flutter](https://github.com/flutter/flutter) | [iOS a11y: don't crash when a scrollable reports an infinite scroll position](https://github.com/flutter/flutter/pull/196516) | Merged |
+| [flutter/flutter](https://github.com/flutter/flutter) | [iOS a11y: place accessibility scroll views in the FlutterView's coordinate space](https://github.com/flutter/flutter/pull/198967) | In review |
+| [flutter/flutter](https://github.com/flutter/flutter) | [iOS: round viewport metrics to whole physical pixels](https://github.com/flutter/flutter/pull/196771) | In review |
+
+[All my Flutter PRs →](https://github.com/flutter/flutter/pulls?q=is%3Apr+author%3Airshadio)
+
+<br>
+
 #### How I work
 
 - **Speed is a feature.** Runtime and allocator changes are benchmarked against an equivalent Go or C program before they ship.
